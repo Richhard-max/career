@@ -1,12 +1,25 @@
-# License
+# License | Лицензия
 
-This work is licensed under a [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+> 🇷🇺 Ниже — описание на русском языке  
+> 🇬🇧 English version below
 
-You are free to:
-- Share — copy and redistribute the material in any medium or format
-- Adapt — remix, transform, and build upon the material for any purpose, even commercially
+---
 
-Under the following terms:
-- **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+> 🇷🇺
+### Все права защищены
 
-No additional restrictions — You may not apply legal terms or technological measures that legally restrict others from doing anything the license permits.
+© Максим Ларин, 2025.  
+Данный материал является интеллектуальной собственностью автора.  
+Разрешается **только просмотр** в рамках публичного репозитория на GitHub.  
+Любое копирование, распространение, цитирование или иное использование  
+запрещены без письменного согласия автора.
+
+---
+
+> 🇬🇧
+### All Rights Reserved
+
+© Maksim Larin, 2025.  
+This material is the intellectual property of the author.  
+You are granted permission to **view** the content only within the context of this public repository on GitHub.  
+Any copying, redistribution, quoting, or other use — in whole or in part — is **strictly prohibited** without the author's prior written consent.
